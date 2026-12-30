@@ -4,7 +4,7 @@ If you've ever recruited for a technical role, you've probably written a job adv
 
 The annoying part isn't writing four documents. It's keeping all four up to date.
 
-At Green Growth Talent, we mapped the recruitment process with the team. I drove the design of task-specific Claude agents and connected them into workflows we actually used on searches. My colleagues helped refine them as we went.
+In a previous recruitment role, we mapped the recruitment process as a team. I drove the design of task-specific Claude agents and connected them into workflows we actually used on searches. My colleagues helped refine them as we went.
 
 This repository is a **public walkthrough**, not a copy of the internal plugin. The examples are entirely fictional. No original employer instructions, candidate data, client brief, account configuration or production integration is included.
 
