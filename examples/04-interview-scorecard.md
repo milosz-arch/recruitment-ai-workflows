@@ -2,7 +2,7 @@
 
 > Fictional transcript excerpt, scorecard and reviewer notes. No real candidate transcript, Asana data or production agent output.
 
-Candidate A has an interview after the recruiter approves their profile. The scorecard draft should use the current ICP (v2), original intake and transcript together.
+After the recruiter approves Candidate A, an agent transfers their profile to LinkedIn Recruiter. The recruiter reaches out, the candidate books via the Calendly link and the recruiter conducts the interview. The scorecard draft uses the current ICP (v2), original intake and interview transcript together.
 
 ## Illustrative interview notes
 
