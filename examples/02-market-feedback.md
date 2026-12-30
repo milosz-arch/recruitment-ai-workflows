@@ -12,21 +12,21 @@ Imagine the initial Metaview search returns these three profile types. The recru
 
 The interesting issue is Candidate A. Their experience is close to the problem the business actually needs to solve. The initial Kafka filter would exclude them.
 
-## Human calibration decision
+## Refine the sourcing profile
 
-The recruiter brings this observation back to the hiring manager. In this example, the hiring manager confirms that streaming experience isn't required for the first project. The team agrees to move Kafka from required to preferred.
+The intake already established that streaming is not essential for the first project. Market feedback highlights the cost of making Kafka an initial sourcing filter. In this fictional example, the ICP is refined to treat Kafka as preferred, and Metaview runs the search again. The ICP is the recruiter's working document; the hiring team does not approve each iteration.
 
 ## Version change
 
-| Criterion | ICP v1 | ICP v2 | Who decided |
+| Criterion | ICP v1 | ICP v2 | Reason |
 |---|---|---|---|
-| Python | Required | Required | Hiring manager and recruiter |
-| SQL | Required | Required | Hiring manager and recruiter |
-| Production pipeline ownership | Required | Required | Hiring manager and recruiter |
-| Kafka | Required, flagged for review | Preferred | Hiring manager and recruiter |
+| Python | Required | Required | Core requirement unchanged |
+| SQL | Required | Required | Core requirement unchanged |
+| Production pipeline ownership | Required | Required | Core requirement unchanged |
+| Kafka | Initial sourcing filter, flagged for review | Preferred | Market feedback; not essential for the initial project |
 | Orchestration/monitoring | Preferred evidence | Preferred evidence | Unchanged |
 
-The source, reason and version change are saved with the current profile. The next sourcing pass starts from ICP v2; it does not quietly remove criteria or assume changing the brief is within the agent's authority.
+The source, reason and version change are saved with the current profile. The next sourcing pass starts from ICP v2. The recruiter then reviews the resulting profiles and approves candidates for transfer to LinkedIn Recruiter.
 
 Candidate B still needs clarification. An unknown is not a confirmed match or a rejection.
 
